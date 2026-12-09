@@ -1,20 +1,20 @@
 {
-  "name": "unoserver",
-  "package": "unoserver",
-  "version": "1.0.0",
-  "title": "مكتبة unoserver — مكتبة unoserver للغة APL للغة APL",
-  "description": "مكتبة unoserver للغة APL. كلمات عربية للغة APL تلف حزمة unoserver.",
-  "entry": "unoserver_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "unoserver"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "unoserver"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-unoserver"
+ "name": "unoserver",
+ "package": "unoserver",
+ "version": "1.0.0",
+ "title": "مكتبة unoserver للغة APL",
+ "description": "مكتبة unoserver للغة APL. كلمات عربية للغة APL تلف حزمة unoserver.",
+ "entry": "unoserver_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "unoserver"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "unoserver"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-unoserver"
 }
